@@ -29,13 +29,13 @@ The development of this component followed a structured, iterative engineering p
 
 ### 🔴 Baseline Inheritance (Version 1)
 * **Initial Status:** The project optimization began by inheriting an existing baseline CAD design file.
-* **Reference Source File:** **`Cassette_Clip_Nasser_ScrewHoleLength_right`** (located within the `Design_Files` directory).
+* **Reference Source File:** The project began using the initial source file, **Cassette_Clip_Nasser_ScrewHoleLength_right**, which has since been archived.
 * **Clinical Outcome:** This baseline model was originally printed in **PETG** and field-tested under continuous diagnostic load at Nasser Hospital, where it suffered catastrophic fracturing after **2 weeks** of usage.
 * **Identified Failures:** High sliding surface friction, material rigidity stress, and critical geometric deviations from the OEM part.
 
 ### 🟡 Advanced Engineering Optimizations (Version 2 - Current)
-* **Updated CAD Reference File:** **`CassetteClipV2`** (located within the `Design_Files` directory).
-* **Engineering Review:** Taking over from the baseline failure, a comprehensive engineering review was conducted. Three critical geometric modifications were introduced within the **`CassetteClipV2`** CAD architecture to mirror the OEM part's performance:
+* **Updated CAD Reference File:** **`CassetteClip`** (located within the `Design_Files` directory).
+* **Engineering Review:** Taking over from the baseline failure, a comprehensive engineering review was conducted. Three critical geometric modifications were introduced within the **`CassetteClip`** CAD architecture to mirror the OEM part's performance:
 
 1. **Interface Profile Matching (Friction Interface):** The geometric contact point where the clip interacts directly with the cassette frame was heavily modified to match the original OEM specifications. Because this area experiences continuous friction during everyday clinical use, precise alignment here is vital to extend the component's operational lifespan.
 2. **Alignment Button Enlargement (Front Dial):** The diameter of the front circular button—which the CR reader mechanism physically pushes—was enlarged to match the original dimensions. The baseline design featured a smaller diameter, which caused axial misalignment during automatic loading cycles.
@@ -45,7 +45,7 @@ The development of this component followed a structured, iterative engineering p
 * **The PETG Challenge:** Prototyping in PETG required intensive manual post-print processing, sanding, and filing to achieve smooth sliding movement. This introduced individual human error into the production line, causing severe geometric inconsistencies between parts and ruining batch replication.
 * **The ABS Solution:** Switching to **ABS** yielded significantly smoother sliding surfaces directly off the print bed and eliminated heavy post-processing.
 * **Screw Travel Slot Tolerances & Light Post-Processing:** Even when printing in **ABS**, dimensional tolerances along the **screw travel slot** (the channel where the locking screw slides) remain sensitive to **ambient printing temperatures/environment** and **batch size** (the number of pieces printed simultaneously on the build plate). Consequently, a **light manual filing/deburring** inside the screw travel slot may occasionally be required to ensure completely smooth screw movement.
-* **Printer Shrinkage Compensation:** To counter the high thermal contraction rate characteristic of ABS, the **`CassetteClipV2`** CAD dimensions were precisely calibrated and expanded according to the specific metrics of the deployment 3D printer, successfully reaching exact OEM dimensions.
+* **Printer Shrinkage Compensation:** To counter the high thermal contraction rate characteristic of ABS, the **`CassetteClip`** CAD dimensions were precisely calibrated and expanded according to the specific metrics of the deployment 3D printer, successfully reaching exact OEM dimensions.
 
 ---
 
@@ -53,7 +53,7 @@ The development of this component followed a structured, iterative engineering p
 
 ### Revision History (Nasser Hospital - Gaza)
 * **Version 1 (V1 - PETG Design Baseline):** Fractured after **2 weeks** due to stress concentration at the neck and high surface friction.
-* **Version 2 (V2 - `CassetteClipV2` ABS Calibrated Design):** Handed over to the biomedical engineer at Nasser Hospital on **September 3, 2026**, with active clinical deployment starting on **September 4, 2026**. 
+* **Version 2 (V2 - `CassetteClip` ABS Calibrated Design):** Handed over to the biomedical engineer at Nasser Hospital on **September 3, 2026**, with active clinical deployment starting on **September 4, 2026**. 
 * **Current Status:** A total of **4 operational pairs (8 individual pieces)** were manufactured and deployed for active validation. **All 4 pairs remain fully functional and have operated flawlessly without a single mechanical fault or degradation for over a month under heavy clinical use.**
 
 ### Multi-Tier Quality Control Flowchart
